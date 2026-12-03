@@ -39,10 +39,10 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Upstream
 
-45 PRs merged across query engines, compilers, drivers, and SDKs:
+46 PRs merged across query engines, compilers, drivers, and SDKs:
 
 - **BerriAI/litellm (Python):** aiohttp connection reset on early stream close for aborted Bedrock Invoke streams [#50657](https://github.com/BerriAI/litellm/pull/50657) merged.
-- **Arize-ai/phoenix (Python/TypeScript):** stepped perf_counter evaluator duration test [#17816](https://github.com/Arize-ai/phoenix/pull/17816), Playwright auth setup idempotency & external resource isolation [#17818](https://github.com/Arize-ai/phoenix/pull/17818), 409/Conflict prompt-delete guard for evaluator-linked prompts [#18184](https://github.com/Arize-ai/phoenix/pull/18184), stop running experiments on dataset deletion [#18220](https://github.com/Arize-ai/phoenix/pull/18220), and batched eval trace deletion with cleanup failure logging [#18275](https://github.com/Arize-ai/phoenix/pull/18275) merged.
+- **Arize-ai/phoenix (Python/TypeScript):** stepped perf_counter evaluator duration test [#17816](https://github.com/Arize-ai/phoenix/pull/17816), Playwright auth setup idempotency & external resource isolation [#17818](https://github.com/Arize-ai/phoenix/pull/17818), 409/Conflict prompt-delete guard for evaluator-linked prompts [#18184](https://github.com/Arize-ai/phoenix/pull/18184), stop running experiments on dataset deletion [#18220](https://github.com/Arize-ai/phoenix/pull/18220), batched eval trace deletion with cleanup failure logging [#18275](https://github.com/Arize-ai/phoenix/pull/18275), and preserve output config description when saving evaluators [#18241](https://github.com/Arize-ai/phoenix/pull/18241) merged.
 - **servo/rust-url (Rust):** reject backslashes in port state for non-special URLs [#1161](https://github.com/servo/rust-url/pull/1161) merged.
 - **petgraph/petgraph (Rust):** expose `is_reversed` and `unreversed` accessors on `MaybeReversedEdgeReference` [#1066](https://github.com/petgraph/petgraph/pull/1066) merged.
 - **tokio-rs/bytes (Rust):** `sign_extend` bounds assertion [#862](https://github.com/tokio-rs/bytes/pull/862) and minimal-versions CI check + serde floor [#863](https://github.com/tokio-rs/bytes/pull/863) merged.
