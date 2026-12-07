@@ -2,7 +2,7 @@ Full Stack Software Engineer at **Adelev8** in Bengaluru, India.
 
 I build diagnostic tooling and CLIs for people shipping with AI agents: token cost meters, agent benchmarks, fresh-clone replay, instruction-file audits.
 
-Portfolio: [w.prince.sh/website](https://w.prince.sh/website) · Writing: [medium.com/@prince.sh](https://medium.com/@prince.sh) · X: [@princejain756](https://x.com/princejain756) · Dev.to: [dev.to/princejain756](https://dev.to/princejain756)
+Portfolio: [prince.sh](https://www.prince.sh) · Archival OS: [w.prince.sh/website](https://w.prince.sh/website) · Writing: [medium.com/@prince.sh](https://medium.com/@prince.sh) · X: [@princejain756](https://x.com/princejain756) · Dev.to: [dev.to/princejain756](https://dev.to/princejain756)
 
 ![ctxvitals auditing a real agent stack](https://raw.githubusercontent.com/princejain756/ctxvitals/main/demo.gif)
 
@@ -33,6 +33,7 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Live systems
 
+- [REACHLINE](https://reachline.prince.sh) - **4th Place Overall (Project Spotlight)** at Configure 2026 (Zeliot Condense x Bosch MPS Summit 2026): real-time Kafka telemetry and dispatch pipeline running 11ms p50 / 18ms p95 across 214,976 messages and 411 Kenworth T660 CAN windows.
 - [MaintainerOS](https://github.com/princejain756/MaintainerOS) - command center for open-source maintainers: repo health, stale backlog, security readiness, issue triage, PR review, Actions reports. Live at [maintaineros.prince.sh](https://maintaineros.prince.sh).
 - [Quantiti](https://quantiti.prince.sh) - live trading journal with real Zerodha Kite order routing.
 - Day job: built and still operate the full stack for [Bigg Bounce](https://biggbounce.com), a 30,000 sq ft entertainment park in Bengaluru - ticketing site, self-service kiosks, POS, QR turnstiles, Razorpay UPI reconciliation, rain-day transfers. 10,238 transactions recorded across 3,526 paid bookings and 7,116 POS orders, peaking at 994 tickets and 937 gate check-ins, backed by 46 Postgres migrations and a five-node Linux fleet; scaled organic Search Console to 31.1k clicks (31.6% CTR, 3.2 avg pos) and Meta CAPI to 10.08x-10.97x ROAS (3.77% CTR).
@@ -76,4 +77,4 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Elsewhere
 
-[Portfolio (w.prince.sh)](https://w.prince.sh/website) · [Engineering Dossier](https://princejain756.github.io) · [MaintainerOS](https://maintaineros.prince.sh) · [Quantiti](https://quantiti.prince.sh) · [LinkedIn](https://www.linkedin.com/in/princejainai/) · [X](https://x.com/princejain756) · mail@prince.sh
+[Portfolio (prince.sh)](https://www.prince.sh) · [Archival OS (w.prince.sh)](https://w.prince.sh/website) · [Engineering Dossier](https://princejain756.github.io) · [MaintainerOS](https://maintaineros.prince.sh) · [Quantiti](https://quantiti.prince.sh) · [LinkedIn](https://www.linkedin.com/in/princejainai/) · [X](https://x.com/princejain756) · mail@prince.sh
