@@ -33,15 +33,16 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Live systems
 
-- [REACHLINE](https://reachline.prince.sh) - **4th Place Overall (Project Spotlight)** at Configure 2026 (Zeliot Condense x Bosch MPS Summit 2026): real-time Kafka telemetry and dispatch pipeline running 11ms p50 / 18ms p95 across 214,976 messages and 411 Kenworth T660 CAN windows.
+- [REACHLINE](https://github.com/condense-io/reachline) - **Top 10 Official Showcase** ([condense-io/reachline](https://github.com/condense-io/reachline) · [live](https://reachline.prince.sh)) at Configure 2026 (Zeliot Condense x Bosch MPS Summit 2026): real-time Kafka telemetry and dispatch pipeline running 11ms p50 / 18ms p95 across 214,976 messages and 411 Kenworth T660 CAN windows.
 - [MaintainerOS](https://github.com/princejain756/MaintainerOS) - command center for open-source maintainers: repo health, stale backlog, security readiness, issue triage, PR review, Actions reports. Live at [maintaineros.prince.sh](https://maintaineros.prince.sh).
 - [Quantiti](https://quantiti.prince.sh) - live trading journal with real Zerodha Kite order routing.
 - Day job: built and still operate the full stack for [Bigg Bounce](https://biggbounce.com), a 30,000 sq ft entertainment park in Bengaluru - ticketing site, self-service kiosks, POS, QR turnstiles, Razorpay UPI reconciliation, rain-day transfers. 10,238 transactions recorded across 3,526 paid bookings and 7,116 POS orders, peaking at 994 tickets and 937 gate check-ins, backed by 46 Postgres migrations and a five-node Linux fleet; scaled organic Search Console to 31.1k clicks (31.6% CTR, 3.2 avg pos) and Meta CAPI to 10.08x-10.97x ROAS (3.77% CTR).
 
 ## Upstream
 
-48 PRs merged across query engines, compilers, drivers, test runners, and SDKs:
+49 PRs merged across query engines, compilers, drivers, test runners, and SDKs:
 
+- **OpenAPITools/openapi-generator (Java/Ruby):** fix enumUnknownDefaultCase mapping and numeric enum constant casing [#25344](https://github.com/OpenAPITools/openapi-generator/pull/25344) merged.
 - **BerriAI/litellm (Python):** aiohttp connection reset on early stream close for aborted Bedrock Invoke streams [#50657](https://github.com/BerriAI/litellm/pull/50657) merged.
 - **Arize-ai/phoenix (Python/TypeScript):** SpanQuery newest-first projection ordering [#17746](https://github.com/Arize-ai/phoenix/pull/17746), stepped perf_counter evaluator duration test [#17816](https://github.com/Arize-ai/phoenix/pull/17816), Playwright auth setup idempotency & external resource isolation [#17818](https://github.com/Arize-ai/phoenix/pull/17818), 409/Conflict prompt-delete guard for evaluator-linked prompts [#18184](https://github.com/Arize-ai/phoenix/pull/18184), stop running experiments on dataset deletion [#18220](https://github.com/Arize-ai/phoenix/pull/18220), batched eval trace deletion with cleanup failure logging [#18275](https://github.com/Arize-ai/phoenix/pull/18275), and preserve output config description when saving evaluators [#18241](https://github.com/Arize-ai/phoenix/pull/18241) merged.
 - **servo/rust-url (Rust):** reject backslashes in port state for non-special URLs [#1161](https://github.com/servo/rust-url/pull/1161) merged.
