@@ -40,8 +40,9 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Upstream
 
-49 PRs merged across query engines, compilers, drivers, test runners, and SDKs:
+50 PRs merged across query engines, compilers, drivers, test runners, and SDKs:
 
+- **axios/axios (JavaScript):** bound AxiosError.toJSON by labeling agents instead of serializing them [#11362](https://github.com/axios/axios/pull/11362) merged.
 - **OpenAPITools/openapi-generator (Java/Ruby):** fix enumUnknownDefaultCase mapping and numeric enum constant casing [#25344](https://github.com/OpenAPITools/openapi-generator/pull/25344) merged.
 - **BerriAI/litellm (Python):** aiohttp connection reset on early stream close for aborted Bedrock Invoke streams [#50657](https://github.com/BerriAI/litellm/pull/50657) merged.
 - **Arize-ai/phoenix (Python/TypeScript):** SpanQuery newest-first projection ordering [#17746](https://github.com/Arize-ai/phoenix/pull/17746), stepped perf_counter evaluator duration test [#17816](https://github.com/Arize-ai/phoenix/pull/17816), Playwright auth setup idempotency & external resource isolation [#17818](https://github.com/Arize-ai/phoenix/pull/17818), 409/Conflict prompt-delete guard for evaluator-linked prompts [#18184](https://github.com/Arize-ai/phoenix/pull/18184), stop running experiments on dataset deletion [#18220](https://github.com/Arize-ai/phoenix/pull/18220), batched eval trace deletion with cleanup failure logging [#18275](https://github.com/Arize-ai/phoenix/pull/18275), and preserve output config description when saving evaluators [#18241](https://github.com/Arize-ai/phoenix/pull/18241) merged.
