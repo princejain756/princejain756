@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Prince Jain's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  : 2553, Total PRs: 249, Total Issues: 20, Contributed to (last year): 69</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  : 2560, Total PRs: 249, Total Issues: 20, Contributed to (last year): 69</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 121.15485748440241;
+        stroke-dashoffset: 121.12030897197668;
       }
     }
   
