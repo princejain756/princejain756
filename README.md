@@ -2,7 +2,7 @@ Full-Stack & AI Systems Engineer at **Adelev8** in Bengaluru (Bangalore), India.
 
 I build production websites and D2C e-commerce storefronts (Next.js 16, React 19, Shopify, Razorpay), performance marketing and technical SEO/GEO systems (27 Google Search Console properties, Meta CAPI), venue operations and ERPNext stacks (Adelev8 Venue OS, Dwar for Bangalore Palace, Lekha 9-warehouse sync), and open-source AI reliability tooling (17 npm CLIs, 3,812 downloads from 2026-11-05 to 2026-12-04). Across upstream open source, I have 50 merged PRs across 24 external repositories (49 on GitHub across 23 repos plus SQLAlchemy via Gerrit) and 2,547 contributions over the past year, alongside 20+ shipped client sites and 7 public Apple App Store apps.
 
-Portfolio: [prince.sh](https://www.prince.sh/) · Solutions: [prince.sh/solutions](https://www.prince.sh/solutions) · Evidence: [prince.sh/evidence](https://www.prince.sh/evidence) · Contact: [prince.sh/contact](https://www.prince.sh/contact) · LinkedIn: [in/princejainai](https://www.linkedin.com/in/princejainai/) · Medium: [medium.com/@prince.sh](https://medium.com/@prince.sh) · X: [@princejain756](https://x.com/princejain756) · Dev.to: [dev.to/princejain756](https://dev.to/princejain756) · YouTube: [@princejain756](https://www.youtube.com/@princejain756) · Instagram: [@princej.sh](https://www.instagram.com/princej.sh/)
+Portfolio: [prince.sh](https://www.prince.sh/) · Solutions: [prince.sh/solutions](https://www.prince.sh/solutions) · Evidence: [prince.sh/evidence](https://www.prince.sh/evidence) · Contact: [prince.sh/contact](https://www.prince.sh/contact) · LinkedIn: [in/princejainai](https://www.linkedin.com/in/princejainai/) · Medium: [medium.com/@prince.sh](https://medium.com/@prince.sh) · X: [@princejainai](https://x.com/princejainai) · Dev.to: [dev.to/princejain756](https://dev.to/princejain756) · YouTube: [@princejain756](https://www.youtube.com/@princejain756) · Instagram: [@princej.sh](https://www.instagram.com/princej.sh/)
 
 ![ctxvitals auditing a real agent stack](https://raw.githubusercontent.com/princejain756/ctxvitals/main/demo.gif)
 
@@ -80,4 +80,4 @@ That's a real `npx ctxvitals` run on my own machine: 886 skills and 14 MCP serve
 
 ## Elsewhere
 
-[Portfolio (prince.sh)](https://www.prince.sh) · [Archival OS (w.prince.sh)](https://w.prince.sh) · [Engineering Dossier](https://princejain756.github.io) · [MaintainerOS](https://maintaineros.prince.sh) · [Quantiti](https://quantiti.prince.sh) · [LinkedIn](https://www.linkedin.com/in/princejainai/) · [X](https://x.com/princejain756) · mail@prince.sh
+[Portfolio (prince.sh)](https://www.prince.sh) · [Archival OS (w.prince.sh)](https://w.prince.sh) · [Engineering Dossier](https://princejain756.github.io) · [MaintainerOS](https://maintaineros.prince.sh) · [Quantiti](https://quantiti.prince.sh) · [LinkedIn](https://www.linkedin.com/in/princejainai/) · [X](https://x.com/princejainai) · mail@prince.sh
